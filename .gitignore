@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.jupyter/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# INE raw data (not redistributed, ~300 MB)
+datos/*
+!datos/README.md
+ResultadosINE2025.html
+*.h5
